@@ -40,3 +40,17 @@
 * End Date
 * Role
 
+
+## Entities
+
+### Acquisition
+* Name
+* Type (picklist)
+* Description
+* Amount
+* Date
+* Source URL
+* Relationships
+   * acquirer (Company, Spin-Off)
+
+
