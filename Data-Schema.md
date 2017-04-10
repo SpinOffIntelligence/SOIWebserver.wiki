@@ -12,8 +12,7 @@
 * Co Applicant
 * Applicant
 * Inventor
-
-## Edges
+* Founders
 
 ### Partner
 
@@ -22,7 +21,22 @@
 * Description
 * Source URL
 
-### Founders
-
 ### Spun Off
+
+* Department
+* Chair
+* Type of Spinoff (picklist)
+* Details of Institutional Involvement
+
+### Teachers
+
+* Start Date
+* End Date
+* Post
+
+### Worked For
+
+* Start Date
+* End Date
+* Role
 
