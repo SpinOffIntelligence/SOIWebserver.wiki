@@ -126,6 +126,25 @@
    * Board Member (Person)
    * Partner (Company, University)
 
+
+### People
+* Name
+* Academic Title
+* Photo
+* Short Bio
+* Education
+* Areas of Expertise (picklist)
+* Phone
+* Fax
+* Email
+* Address
+* City
+* Zip Code
+* Country
+* Publications
+* Relationships
+   * Works For (Spin Off, Company, University)
+
 ### Acquisition
 * Name
 * Type (picklist)
