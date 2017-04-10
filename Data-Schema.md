@@ -69,5 +69,20 @@
    * Funded (Company, SpinOff)
    * Advisor (Person)
 
-
+### Patent
+* Name
+* Description
+* Patent Number
+* Application Date
+* Date Granted
+* IPC main class
+* IPC index class
+* Reclasified IPC (MCD)
+* IPC-Search file
+* Source URL1
+* Source URL2
+* Relationships
+   * Applicant (Company, SpinOff)
+   * Co Applicant (Company, SpinOff)
+   * Inventor (Person)
 
