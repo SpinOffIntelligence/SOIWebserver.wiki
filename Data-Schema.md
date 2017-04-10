@@ -188,3 +188,12 @@
    * Co Applicant (Company, SpinOff)
    * Inventor (Person)
 
+### Media Mention
+* Title
+* Event Type (picklist)
+* Date
+* Details
+* Categories
+* Source
+* Relationships
+   * Media Target (SpinOff, Company, University, Person)
