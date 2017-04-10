@@ -43,6 +43,28 @@
 
 ## Entities
 
+### University
+* Name
+* Year Founded
+* Description
+* Type (picklist)
+* Programs (picklist)
+* Website
+* Address
+* City
+* State/Provence
+* Zip Code
+* Country
+* Phone
+* Email
+* Number of students
+* Source Website 1
+* Source Website 2
+* LinkedIn Profile
+* Relationships
+   * Teachers (Person)
+   * Spun off (SpinOff)
+
 ### SpinOff
 * Name
 * Status (picklist)
