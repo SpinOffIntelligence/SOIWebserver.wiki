@@ -51,6 +51,23 @@
 * Date
 * Source URL
 * Relationships
-   * acquirer (Company, Spin-Off)
+   * Acquired (Company, Spin-Off)
+   * Acquirer (Company, Spin-Off)
+
+### Investment
+* Name
+* Description
+* Type (picklist)
+* Stage (picklist)
+* Round (picklist)
+* Amount
+* Date
+* Details
+* Source URL
+* Relationships
+   * Investor (Company, Person)
+   * Funded (Company, SpinOff)
+   * Advisor (Person)
+
 
 
