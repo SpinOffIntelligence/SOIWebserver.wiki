@@ -73,8 +73,36 @@
    * Board Member (Person)
    * Partner (Company, University)
 
-
-
+### Company
+* Name
+* Type (picklist)
+* Status (picklist)
+* Year Founded
+* Business Activity Details
+* Description
+* Logo
+* Products/Technology
+* Products Category (picklist)
+* Industry / Sector (picklist)
+* Areas of Technology Application (picklist)
+* Phase of Development (picklist)
+* Business Model (picklist)
+* Annual TurnOver
+* Website
+* Address
+* City
+* Zip Code
+* Country
+* Phone
+* Email
+* Number of employees
+* Source Website 1
+* Source Website 2
+* LinkedIn Profile
+* Relationships
+   * Founded (Person)
+   * Board Member (Person)
+   * Partner (Company, University)
 
 ### Acquisition
 * Name
